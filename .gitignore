@@ -14,9 +14,9 @@
 # Local checks
 !/.gitattributes
 !/.devnorm/config.json
-!/.githooks/pre-commit
 !/.github/workflows/check.yml
 !/tools/check.py
+!/tools/quality.py
 /artifacts/
 /.worktrees/
 .env
