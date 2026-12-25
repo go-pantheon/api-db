@@ -26,3 +26,11 @@ ij_protobuf_string_quote_style = double
 ij_protobuf_space_after_colon = true
 ij_protobuf_space_before_colon = false
 ij_protobuf_space_inside_message_braces = false
+
+[*.{yml,yaml,md,json}]
+indent_style = space
+indent_size = 2
+
+[*.py]
+indent_style = space
+indent_size = 4

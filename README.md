@@ -23,3 +23,7 @@ If you have any suggestions or feedback, please feel free to open an issue or su
 ## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
+
+## Development checks
+
+Run `python3 -B tools/check.py quick` from the repository root. See [check prerequisites and commands](docs/conventions.md) and [repository layout](docs/architecture.md).
